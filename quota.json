@@ -1,10 +1,10 @@
 {
   "plan": "Free",
-  "used_pct": 8,
-  "remaining_pct": 92,
+  "used_pct": 9,
+  "remaining_pct": 91,
   "reset_at": "2026-12-23T02:23:00+08:00",
   "reset_text": "12/23 02:23",
   "extra_tokens_used_pct": 5,
   "extra_tokens_left": "15B tokens",
-  "updated_at": "2026-12-17T00:00:27.074810+08:00"
+  "updated_at": "2026-12-17T03:00:22.051734+08:00"
 }
